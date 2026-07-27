@@ -1,0 +1,3 @@
+SCHEMA - define  the structure 
+SCHEMA- model
+using model we perform CRUD operations
